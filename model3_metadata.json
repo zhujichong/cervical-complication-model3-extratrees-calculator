@@ -1,0 +1,77 @@
+{
+  "model_name": "ExtraTrees",
+  "threshold": 0.5047431287743076,
+  "features": [
+    "Age_65_or_above",
+    "BMI_abnormal_or_overweight",
+    "Smoking",
+    "Hypertension",
+    "Diabetes_mellitus",
+    "Coronary_heart_disease",
+    "Cerebrovascular_disease",
+    "Low_albumin",
+    "Renal_dysfunction",
+    "Inflammatory_activation",
+    "Anemia_related_abnormality",
+    "Cervical_structural_risk"
+  ],
+  "feature_definitions": {
+    "Age_65_or_above": {
+      "label_en": "Age ≥65 years",
+      "definition_zh": "年龄≥65岁"
+    },
+    "BMI_abnormal_or_overweight": {
+      "label_en": "Abnormal or overweight BMI",
+      "definition_zh": "BMI <18.5 或 ≥24 kg/m²"
+    },
+    "Smoking": {
+      "label_en": "Smoking",
+      "definition_zh": "有吸烟史或当前吸烟"
+    },
+    "Hypertension": {
+      "label_en": "Hypertension",
+      "definition_zh": "既往诊断高血压"
+    },
+    "Diabetes_mellitus": {
+      "label_en": "Diabetes mellitus",
+      "definition_zh": "既往诊断糖尿病"
+    },
+    "Coronary_heart_disease": {
+      "label_en": "Coronary heart disease",
+      "definition_zh": "既往诊断冠心病"
+    },
+    "Cerebrovascular_disease": {
+      "label_en": "Cerebrovascular disease",
+      "definition_zh": "既往诊断脑血管疾病/脑梗死等"
+    },
+    "Low_albumin": {
+      "label_en": "Hypoalbuminemia",
+      "definition_zh": "ALB <35 g/L"
+    },
+    "Renal_dysfunction": {
+      "label_en": "Renal dysfunction",
+      "definition_zh": "BUN >7.1、Cr升高、Cys-C >1.05或Ccr <60，任一满足"
+    },
+    "Inflammatory_activation": {
+      "label_en": "Inflammatory activation",
+      "definition_zh": "WBC >10、hs-CRP >10、ESR >20或NEUT% >75，任一满足"
+    },
+    "Anemia_related_abnormality": {
+      "label_en": "Anemia-related abnormality",
+      "definition_zh": "男性RBC <4.3或HCT <0.39；女性RBC <3.8或HCT <0.35"
+    },
+    "Cervical_structural_risk": {
+      "label_en": "Cervical structural risk",
+      "definition_zh": "存在OPLL、OALL或颈椎失稳任一项"
+    }
+  },
+  "training_n": 3290,
+  "training_events": 283,
+  "validation_n": 1377,
+  "validation_events": 111,
+  "validation_auc": 0.7835596259766876,
+  "validation_sensitivity": 0.6126126126126126,
+  "validation_specificity": 0.8025276461295419,
+  "validation_accuracy": 0.7872185911401598,
+  "validation_brier_score": 0.1600197375516073
+}
